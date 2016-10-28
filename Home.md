@@ -1,7 +1,19 @@
 # Data to Capture and Display
 
 ## Req Object
-* Socket
- * Bytes Read
 * Headers
- *  
+ * Host
+ * Connection
+ * User-Agent
+ * Accept
+ * If-Modified Since
+* url
+* method
+* statusCode
+* statusMessage
+* params
+* query
+* body
+* session
+* cookies
+* signedCookies
