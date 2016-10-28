@@ -2,6 +2,6 @@
 
 ## Req Object
 * Socket
-* * Bytes Read
+ * Bytes Read
 * Headers
-* * 
+ *  
